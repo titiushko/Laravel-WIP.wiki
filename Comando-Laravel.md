@@ -1,24 +1,24 @@
 ```
-php artisan clear-compiled`
+php artisan clear-compiled
 ```
 ```
-php artisan cache:clear`
+php artisan cache:clear
 ```
 ```
-php artisan config:clear`
+php artisan config:clear
 ```
 ```
-php artisan config:cache`
+php artisan config:cache
 ```
 ```
-php artisan route:clear`
+php artisan route:clear
 ```
 ```
-php artisan serve`
+php artisan serve
 ```
 ```
-composer update`
+composer update
 ```
 ```
-php artisan vendor:publish`
+php artisan vendor:publish
 ```
